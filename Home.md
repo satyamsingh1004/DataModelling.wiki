@@ -62,9 +62,13 @@ Supplier_Key | Supplier_Code | Supplier_Name | Supplier_State | Effective_Date |
 
 <html>
 <body>
+<!--StartFragment-->
+
 Supplier_Key | Supplier_Code | Supplier_Name | Original_Supplier_State | Effective_Date | Current_Supplier_State
 -- | -- | -- | -- | -- | --
 123 | ABC | Acme Supply Co | CA | 2004-12-22T00:00:00 | IL
+
+<!--EndFragment-->
 </body>
 </html>
 
