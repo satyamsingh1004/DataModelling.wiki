@@ -55,3 +55,21 @@ Supplier_Key | Supplier_Code | Supplier_Name | Supplier_State | Effective_Date |
 </html>
 
 * The Current_Flag value of 'Y' indicates the current tuple version.
+* Type 2 SCDs are not a good choice if the dimensional model is subject to frequent change
+
+## Type 3: add new attribute
+* This method tracks changes using separate columns and preserves limited history. The original table structure in Type 1 and Type 2 is the same but Type 3 adds additional columns.
+
+<html>
+<body>
+<!--StartFragment-->
+
+Supplier_Key | Supplier_Code | Supplier_Name | Original_Supplier_State | Effective_Date | Current_Supplier_State
+-- | -- | -- | -- | -- | --
+123 | ABC | Acme Supply Co | CA | 2004-12-22T00:00:00 | IL
+
+<!--EndFragment-->
+</body>
+</html>
+
+* One variation of this is to create the field Previous_Supplier_State instead of Original_Supplier_State which would track only the most recent historical change.
