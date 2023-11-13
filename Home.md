@@ -53,3 +53,5 @@ Supplier_Key | Supplier_Code | Supplier_Name | Supplier_State | Effective_Date |
 <br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
+
+* The Current_Flag value of 'Y' indicates the current tuple version.
