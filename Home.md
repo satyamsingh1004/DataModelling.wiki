@@ -23,3 +23,18 @@ Supplier_Key | Supplier_Code | Supplier_Name | Supplier_State | Version
 <br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
+
+Another method is to add 'effective date' columns.
+
+<html>
+<body>
+<!--StartFragment-->
+
+Supplier_Key | Supplier_Code | Supplier_Name | Supplier_State | Start_Date | End_Date
+-- | -- | -- | -- | -- | --
+123 | ABC | Acme Supply Co | CA | 2000-01-01T00:00:00 | 2004-12-22T00:00:00
+124 | ABC | Acme Supply Co | IL | 2004-12-22T00:00:00 | NULL
+
+<p style="margin: 0.5em 0px; color: rgb(32, 33, 34); font-family: sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">The Start date/time of the second row is equal to the End date/time of the previous row. The null End_Date in row two in</p><!--EndFragment-->
+</body>
+</html>
