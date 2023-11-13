@@ -74,3 +74,11 @@ Supplier_Key | Supplier_Code | Supplier_Name | Original_Supplier_State | Effecti
 
 * This record contains a column for the original state and current state—cannot track the changes if the supplier relocates a second time.
 * One variation of this is to create the field Previous_Supplier_State instead of Original_Supplier_State which would track only the most recent historical change.
+
+## Type 4: add history table
+* one table keeps the current data, and an additional table is used to keep a record of some or all changes.
+
+## Type 5
+
+Type 6: combined approach
+The Type 6 method combines the approaches of types 1, 2 and 3 (1 + 2 + 3 = 6). 
