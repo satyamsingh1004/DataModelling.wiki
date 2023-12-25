@@ -1,4 +1,19 @@
+# Star Schema
+* It is composed of a single fact table that references any number of dimension tables.
+
+# Dimensional Modelling
+* Dimensional modeling always uses the concept of facts (measures, the quantitative data for analysis), and dimensions (context). Facts are typically (but not always) numeric values that can be aggregated, and dimensions are groups of hierarchies and descriptors that define the facts.
+For example, sales amount is a fact; timestamp, product, register#, store#, etc. are elements of dimensions. 
+
+# Data Mart
+* Data marts are a subset of data warehouses oriented to a specific line of business or functional area of an organization (e.g., marketing, finance, sales). 
+
+# Granularity
+* Granularity represents the level of information stored in a table.
+
+
 # Slowly changing dimension
+* These are dimensions used to manage both historical data and current data in data warehousing
 * Reference: https://en.wikipedia.org/wiki/Slowly_changing_dimension
 * A slowly changing dimension (SCD) in data management and data warehousing is a dimension which contains relatively static data  which can change slowly but unpredictably, rather than according to a regular schedule.
 * Some scenarios can cause referential integrity problems. Dealing with these issues involves SCD management methodologies referred to as Type 0 through 6.
@@ -84,6 +99,3 @@ Type 6: combined approach
 The Type 6 method combines the approaches of types 1, 2 and 3 (1 + 2 + 3 = 6). 
 
 
-# Dimentional Modelling
-* Dimensional modeling always uses the concept of facts (measures, the quantitative data for analysis), and dimensions (context). Facts are typically (but not always) numeric values that can be aggregated, and dimensions are groups of hierarchies and descriptors that define the facts.
-For example, sales amount is a fact; timestamp, product, register#, store#, etc. are elements of dimensions. 
