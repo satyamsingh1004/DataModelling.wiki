@@ -85,5 +85,5 @@ The Type 6 method combines the approaches of types 1, 2 and 3 (1 + 2 + 3 = 6).
 
 
 # Dimentional Modelling
-* Dimensional modeling always uses the concepts of facts (measures), and dimensions (context). Facts are typically (but not always) numeric values that can be aggregated, and dimensions are groups of hierarchies and descriptors that define the facts.
+* Dimensional modeling always uses the concept of facts (measures, the quantitative data for analysis), and dimensions (context). Facts are typically (but not always) numeric values that can be aggregated, and dimensions are groups of hierarchies and descriptors that define the facts.
 For example, sales amount is a fact; timestamp, product, register#, store#, etc. are elements of dimensions. 
