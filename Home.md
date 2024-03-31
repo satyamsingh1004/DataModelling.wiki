@@ -2,6 +2,11 @@
 1. Relational Modelling - Transactional Data
 2. Dimentional Modelling - Analytical Data, Data warehouse
 3. Enterprise Modelling - Entire Organization Data 
+
+# Normalization
+Normalization is a way of organizing the data in the database. We use normalization in relational data modelling. Normalization reduces data redundancy and inconsistent data dependency.
+
+
 # Star Schema
 * It is composed of a single fact table that references any number of dimension tables.
 
