@@ -20,6 +20,9 @@ In data modelling we should resolve many to many relationships by introducing br
   Must be in 2NF
   All the non primary attributes must be only dependent on the primary key attribute and not on any other attribute.
 
+![image](https://github.com/satyamsingh1004/DataModelling/assets/18613788/f55e5c33-bc20-4ce6-a5f8-aadc512ff483)
+
+
 
 # Star Schema
 * It is composed of a single fact table that references any number of dimension tables.
