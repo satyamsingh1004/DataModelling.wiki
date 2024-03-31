@@ -12,6 +12,7 @@ Normalization is a way of organizing the data in the database. We use normalizat
 * Second Normal Form (2NF)
   Must be in 1NF
   
+In data modelling we should resolve many to many relationships by introducing bridge or associative entity
 ![image](https://github.com/satyamsingh1004/DataModelling/assets/18613788/bc0c66e6-86f7-4e18-8f22-9a437709e004)
 
   An entity must be complete
