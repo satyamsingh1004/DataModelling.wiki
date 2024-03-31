@@ -11,6 +11,9 @@ Normalization is a way of organizing the data in the database. We use normalizat
   Every attribute is single valued
 * Second Normal Form (2NF)
   Must be in 1NF
+  
+![image](https://github.com/satyamsingh1004/DataModelling/assets/18613788/bc0c66e6-86f7-4e18-8f22-9a437709e004)
+
   An entity must be complete
 * Third Normal Form (3NF)
 
