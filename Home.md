@@ -1,3 +1,7 @@
+# 3 types of Data Modelling
+1. Relational Modelling - Transactional Data
+2. Dimentional Modelling - Analytical Data, Data warehouse
+3. Enterprise Modelling - Entire Organization Data 
 # Star Schema
 * It is composed of a single fact table that references any number of dimension tables.
 
@@ -97,5 +101,8 @@ Supplier_Key | Supplier_Code | Supplier_Name | Original_Supplier_State | Effecti
 
 Type 6: combined approach
 The Type 6 method combines the approaches of types 1, 2 and 3 (1 + 2 + 3 = 6). 
+
+
+
 
 
