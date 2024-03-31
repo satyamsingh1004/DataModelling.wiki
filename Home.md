@@ -1,6 +1,6 @@
 # 3 types of Data Modelling
 1. Relational Modelling - Transactional Data
-2. Dimentional Modelling - Analytical Data, Data warehouse
+2. Dimensional Modelling - Analytical Data, Data warehouse
 3. Enterprise Modelling - Entire Organization Data 
 
 # Normalization
