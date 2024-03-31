@@ -18,6 +18,7 @@ In data modelling we should resolve many to many relationships by introducing br
   An entity must be complete
 * Third Normal Form (3NF)
   Must be in 2NF
+  All the non primary attributes must be only dependent on the primary key attribute and not on any other attribute.
 
 
 # Star Schema
