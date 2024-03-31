@@ -10,6 +10,8 @@ Normalization is a way of organizing the data in the database. We use normalizat
 * First Normal Form (1NF)
   Every attribute is single valued
 * Second Normal Form (2NF)
+  Must be in 1NF
+  An entity must be complete
 * Third Normal Form (3NF)
 
 
