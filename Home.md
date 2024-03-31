@@ -25,6 +25,8 @@ In data modelling we should resolve many to many relationships by introducing br
 
 ![image](https://github.com/satyamsingh1004/DataModelling/assets/18613788/3fa7addb-8a5d-4f4e-a872-cc5be13ed8bd)
 
+![image](https://github.com/satyamsingh1004/DataModelling/assets/18613788/5e794fd5-65d7-4bfb-9fee-f95bca5a4907)
+
 
 # Star Schema
 * It is composed of a single fact table that references any number of dimension tables.
