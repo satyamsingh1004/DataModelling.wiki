@@ -7,16 +7,16 @@
 Normalization is a way of organizing the data in the database. We use normalization in relational data modelling. Normalization reduces data redundancy and inconsistent data dependency.
 
 ## Levels of Normalization
-* First Normal Form (1NF)
+* First Normal Form (1NF) - Single valued - 
   Every attribute is single valued
-* Second Normal Form (2NF)
+* Second Normal Form (2NF) - Complete -
   Must be in 1NF
   
 In data modelling we should resolve many to many relationships by introducing bridge or associative entity
 ![image](https://github.com/satyamsingh1004/DataModelling/assets/18613788/bc0c66e6-86f7-4e18-8f22-9a437709e004)
 
   An entity must be complete
-* Third Normal Form (3NF)
+* Third Normal Form (3NF) - Only - 
   Must be in 2NF
   All the non primary attributes must be only dependent on the primary key attribute and not on any other attribute.
 
