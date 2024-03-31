@@ -6,6 +6,12 @@
 # Normalization
 Normalization is a way of organizing the data in the database. We use normalization in relational data modelling. Normalization reduces data redundancy and inconsistent data dependency.
 
+## Levels of Normalization
+* First Normal Form (1NF)
+  Every attribute is single valued
+* Second Normal Form (2NF)
+* Third Normal Form (3NF)
+
 
 # Star Schema
 * It is composed of a single fact table that references any number of dimension tables.
