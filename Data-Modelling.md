@@ -1,0 +1,2 @@
+* Conceptual Model - key business entities for the Entity with their relationships divided into business subject areas
+* Logical Model - conceptual model extended with attributes for business entities and addition of less significant entities and relationships
